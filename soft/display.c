@@ -435,6 +435,7 @@ void Display_Char(uint8_t x, char s, RGBColorType colorH, RGBColorType colorL)
 
 #define FONT_WIDTH cfont.x_size
 #define FONT_HEIGHT cfont.y_size
+	if(s >= cfont.offset + cfont.numchars) return;
 
 	if(x >= 10)
 		return;
